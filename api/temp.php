@@ -11,10 +11,10 @@ if ($method === 'POST') {
     $last_part = end($uri_parts);
 
     if ($last_part === 'login') {
-        include 'login.php';
+        include __DIR__ . '/login.php';
     } 
     else if ($last_part === 'register') {
-        include 'register.php';
+        include __DIR__ . '/register.php';
     }
 }
 if ($method === 'GET') {

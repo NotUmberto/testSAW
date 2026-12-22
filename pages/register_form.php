@@ -6,13 +6,13 @@
     <head>
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="../assets/css/style.css">
         <title>TestSAW</title>
     </head>
     <body>
         <div class="flex-container">
             <?php
-                include 'header.php';
+                include __DIR__ . '/../includes/header.php';
             ?>
 
             <h1 id="welcomeMessage">♪ Benvenuto su <span id="test">Test</span><span id="saw">SAW </span>♪</h1>
@@ -46,12 +46,8 @@
 
             <p id="feedbackMessage" class="feedbackMessage">feedback</p>
 
-            <footer class="footer" id="footer">
-                <a href="under_construction.php">About</a>
-                <a href="under_construction.php">Contatti</a>
-                <a href="under_construction.php">Privacy</a>
-            </footer>
+            <?php include __DIR__ . '/../includes/footer.php'; ?>
         </div>
-        <script src="register_form.js"></script>
+        <script src="../assets/js/register_form.js"></script>
     </body>
 </html>

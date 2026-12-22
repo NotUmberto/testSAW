@@ -71,7 +71,7 @@
             exit();
         }
         
-        include 'connection.php';
+        include __DIR__ . '/../includes/connection.php';
 
         $hashed_password = password_hash($password, PASSWORD_DEFAULT);
 

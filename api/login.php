@@ -19,7 +19,7 @@ if ($method == 'POST') {
         exit();
     }
 
-    include 'connection.php';
+    include __DIR__ . '/../includes/connection.php';
 
     $stmt = mysqli_prepare($conn, "SELECT * FROM utenti WHERE email = ?");
     mysqli_stmt_bind_param($stmt, "s", $email);
@@ -46,6 +46,7 @@ if ($method == 'POST') {
         $_SESSION['id_utente'] = $user['id_utente'];
         $_SESSION['email'] = $user['email'];
         $_SESSION['nickname'] = $user['nickname'];
+        $_SESSION['login'] = true;
 
         echo json_encode(["message" => "Login effettuato con successo"]);
         http_response_code(200);

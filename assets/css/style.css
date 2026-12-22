@@ -7,7 +7,8 @@ body {
       to bottom,
       #000 0%,
       #000 12%,
-      #776c6c 80%
+      #776c6c 80%,
+        #000 100%
     );
     color: white;
     font-weight: bold;
@@ -84,7 +85,8 @@ body {
     padding: 20px;
     margin: 0 32%;
     margin-top: 20px;
-    background-color: rgba(255, 255, 255, 0.372);
+    background: linear-gradient(315deg, #653f88, rgba(25, 25, 25, 0.95));
+    border: 2px solid white;
     border-radius: 20px;
     animation: dissolvenza 1.5s ease-in-out;
 }
@@ -117,7 +119,7 @@ p.form-label {
     padding: 10px 20px;
     background-color: black;
     color: white;
-    border: none;
+    border: 2px solid white;
     border-radius: 5px;
     cursor: pointer;
     font-weight: bold;
@@ -164,7 +166,7 @@ p.form-label {
 }
 
 .footer a { 
-    color: black;
+    color: rgb(182, 178, 178);
     text-decoration: none;
     margin: 0 10px;
 }
@@ -188,7 +190,8 @@ p.form-label {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    background-color: rgba(255, 255, 255, 0.367);
+    background: linear-gradient(315deg, #653f88, rgba(25, 25, 25, 0.95));
+    border: 2px solid white;
     border-radius: 20px;
     margin: 20px auto;
     margin-top: 60px;
@@ -225,3 +228,155 @@ p.form-label {
     transition: transform 0.2s ease-in-out;
     text-decoration: underline;
 }
+
+#playDiv { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(135deg, #653f88, rgba(25, 25, 25, 0.95));
+    border: 2px solid white;
+    border-radius: 20px;
+    margin: 20px auto;
+    margin-top: 60px;
+    height: auto;
+    width: 60%;
+    padding: 20px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 18px;
+    text-align: left;
+}
+
+#playDivP { 
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    padding: 5px;
+    font-size: 40px;
+}
+
+#playDivFlex { 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+}
+
+#playDivItem { 
+    border: 2px solid white;
+    border-radius: 10px;
+    padding: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+#playDivItem i { 
+    margin-left: 5px;
+    margin-right: 0px;
+    font-size: 20px;
+}
+
+#playDivItem:hover { 
+    background-color: rgba(255, 255, 255, 0.22);
+    transition: background-color 0.2s ease-in-out;
+    transform: translateY(-3px);
+    transition: transform 0.2s ease-in-out;
+}
+
+#playDivItem a.index-link {
+    margin-left: 0px;
+    font-size: 20px; 
+    text-decoration: none;
+    color: white;
+    transform: none;
+}
+
+#intranetH1 { 
+    text-align: center;
+    margin-top: 60px;
+    padding: 5px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 50px;
+}
+
+#arrow { 
+    margin-top: 30px;
+    margin-bottom: 20px;
+    display: block;
+    font-size: 60px;
+    text-align: center;
+    animation: dissolvenza 1.5s ease-in-out;
+    transition: transform 0.2s ease-in-out;
+}
+
+#leaderboardDiv { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(215deg, #653f88, rgba(25, 25, 25, 0.95));
+    border: 2px solid white;
+    border-radius: 20px;
+    margin: 20px auto;
+    margin-top: 40px;
+    height: auto;
+    width: 40%;
+    padding: 20px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 18px;
+    text-align: left;
+}
+
+#leaderboardH2 { 
+    text-align: center;
+    margin-top: 0px;
+    padding: 5px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+#playersDiv { 
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+}
+
+#playersDiv ul {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.leaderboard-item { 
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 10px;
+    border: 2px solid white;
+    background-color: rgba(0, 0, 0, 0.707);
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.first-place {
+    background-color: rgba(255, 217, 0, 0.716);
+}
+
+.second-place {
+    background-color: rgba(192, 192, 192, 0.464);
+}
+
+.third-place {
+    background-color: rgba(165, 42, 42, 0.745);
+}
+

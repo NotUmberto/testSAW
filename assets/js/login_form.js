@@ -1,15 +1,16 @@
 let loginButton = document.getElementById('loginButton');
+let loginForm = document.getElementById('login-form');
 let emailInput = document.getElementById('emailInput');
 let passwordInput = document.getElementById('passwordInput');
 let feedbackMessage = document.getElementById('feedbackMessage');
 
-loginButton.addEventListener('submit', async function(e) {
+loginForm.addEventListener('submit', async function(e) {
     e.preventDefault();
     let email = emailInput.value;
     let password = passwordInput.value;
 
     try { 
-        const response = await fetch('login.php', {
+        const response = await fetch('../api/login.php', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'

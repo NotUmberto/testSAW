@@ -1,4 +1,5 @@
 let nameInput = document.getElementById('nameInput');
+let registerForm = document.getElementById('login-form');
 let surnameInput = document.getElementById('surnameInput');
 let emailInput = document.getElementById('emailInput');
 let nicknameInput = document.getElementById('nicknameInput');
@@ -7,7 +8,7 @@ let confirmPasswordInput = document.getElementById('confirmPasswordInput');
 let registerButton = document.getElementById('registerButton');
 let feedbackMessage = document.getElementById('feedbackMessage');
 
-registerButton.addEventListener('submit', async function(e) {
+registerForm.addEventListener('submit', async function(e) {
     e.preventDefault();
     let name = nameInput.value;
     let surname = surnameInput.value;
@@ -16,7 +17,7 @@ registerButton.addEventListener('submit', async function(e) {
     let password = passwordInput.value;
     let confirmPassword = confirmPasswordInput.value;
 
-    jsonData = { 
+    const jsonData = { 
         name: name,
         surname: surname,
         email: email,
@@ -26,7 +27,7 @@ registerButton.addEventListener('submit', async function(e) {
     };
 
     try {
-        const response = await fetch('register.php', {
+        const response = await fetch('../api/register.php', {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'

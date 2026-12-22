@@ -1,7 +1,5 @@
 <?php
 
-    //DA NON USARE
-
     if (!isset($_SESSION['login'])) {
         $_SESSION['login'] = false;
     }
@@ -12,8 +10,8 @@
         <div class="header" id="header-logged">
                 <a href="..."> primo link </a>
                 <a href="..."> secondo link </a>
-                <a href="..."> terzo link </a>
-                <a href="logout.php"> Logout </a>
+                <a href="intranet.php"> Intranet </a>
+                <a href="../logout.php"> Logout </a>
             </div>
         STAMPA;
     } else {
