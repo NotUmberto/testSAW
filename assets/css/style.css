@@ -5,12 +5,12 @@ body {
     min-height: 100vh;
     background: linear-gradient(
       to bottom,
-      #000 0%,
-      #000 12%,
-      #776c6c 80%,
-        #000 100%
+      #1F3D2B 0%,
+      #1F3D2B 12%,
+      rgba(31, 61, 43, 0.88) 80%,
+      #1F3D2B 100%
     );
-    color: white;
+    color: #E8DCC4;
     font-weight: bold;
 }
 
@@ -38,21 +38,23 @@ body {
     display: flex;
     align-items: center;
     gap: 16px;
-    background-color: black;
-    color: #F5E6D3;
+    background-color: #1F3D2B;
+    color: #E8DCC4;
     width: 100%;
     min-height: 40px;
     animation: dissolvenza 1.5s ease-in-out;
+    border-bottom: 2px solid #8B5CF6;
+    box-shadow: 0 4px 12px rgba(139, 92, 246, 0.35);
 }
 
 .header a { 
-    color: #F5E6D3;
+    color: #E8DCC4;
     text-decoration: none;
     margin-left: 20px;
 }
 
 .header a { 
-    color: #F5E6D3;
+    color: #E8DCC4;
     text-decoration: none;
     margin-left: 20px;
     transition: transform 0.2s ease;
@@ -85,8 +87,9 @@ body {
     padding: 20px;
     margin: 0 32%;
     margin-top: 20px;
-    background: linear-gradient(315deg, #653f88, rgba(25, 25, 25, 0.95));
-    border: 2px solid white;
+    background: linear-gradient(315deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
     border-radius: 20px;
     animation: dissolvenza 1.5s ease-in-out;
 }
@@ -112,14 +115,16 @@ p.form-label {
     margin-bottom: 5px;
     border-radius: 5px;
     border: none;
+    background-color: #E8DCC4;
+    color: #1F3D2B;
 }
 
 .form-button { 
     font-family: Poppins, sans-serif;
     padding: 10px 20px;
-    background-color: black;
-    color: white;
-    border: 2px solid white;
+    background-color: #8B5CF6;
+    color: #E8DCC4;
+    border: 2px solid #E8DCC4;
     border-radius: 5px;
     cursor: pointer;
     font-weight: bold;
@@ -128,7 +133,7 @@ p.form-label {
 }
 
 .form-button:hover { 
-    background-color: rgb(43, 42, 42);
+    background-color: #523693;
     transform: translateY(-3px);
     transition: transform 0.2s ease-in-out;
 }
@@ -137,7 +142,8 @@ p.form-label {
     display: none;
     text-align: center;
     margin-top: 10px;
-    background-color: rgba(255, 255, 255, 0.877);
+    background-color: #E8DCC4;
+    color: #1F3D2B;
     width: fit-content;
     padding: 10px;
     text-align: center;
@@ -147,16 +153,16 @@ p.form-label {
 
 .error { 
     display: block;
-    background-color: #ffcccc;
-    color: red;
-    border: 1px solid red;
+    background-color: #8B5CF6;
+    color: #E8DCC4;
+    border: 1px solid #E8DCC4;
 }
 
 .success { 
     display: block;
-    background-color: #ccffcc;
-    color: green;
-    border: 1px solid green;
+    background-color: #E8DCC4;
+    color: #1F3D2B;
+    border: 1px solid #1F3D2B;
 }
 
 .footer { 
@@ -166,7 +172,7 @@ p.form-label {
 }
 
 .footer a { 
-    color: rgb(182, 178, 178);
+    color: #E8DCC4;
     text-decoration: none;
     margin: 0 10px;
 }
@@ -179,7 +185,7 @@ p.form-label {
 
 #indexH1 { 
     text-align: center;
-    margin-top: 120px;
+    margin-top: 200px;
     padding: 5px;
     animation: dissolvenza 1.5s ease-in-out;
     font-size: 70px;
@@ -190,8 +196,9 @@ p.form-label {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    background: linear-gradient(315deg, #653f88, rgba(25, 25, 25, 0.95));
-    border: 2px solid white;
+    background: linear-gradient(315deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
     border-radius: 20px;
     margin: 20px auto;
     margin-top: 60px;
@@ -212,7 +219,7 @@ p.form-label {
 .index-link { 
     font-family: Poppins, sans-serif;
     padding: 10px 20px;
-    color: white;
+    color: #E8DCC4;
     border: none;
     border-radius: 5px;
     cursor: pointer;
@@ -234,8 +241,9 @@ p.form-label {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    background: linear-gradient(135deg, #653f88, rgba(25, 25, 25, 0.95));
-    border: 2px solid white;
+    background: linear-gradient(135deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
     border-radius: 20px;
     margin: 20px auto;
     margin-top: 60px;
@@ -264,7 +272,8 @@ p.form-label {
 }
 
 #playDivItem { 
-    border: 2px solid white;
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.35);
     border-radius: 10px;
     padding: 5px;
     cursor: pointer;
@@ -278,7 +287,7 @@ p.form-label {
 }
 
 #playDivItem:hover { 
-    background-color: rgba(255, 255, 255, 0.22);
+    background-color: rgba(139, 92, 246, 0.28);
     transition: background-color 0.2s ease-in-out;
     transform: translateY(-3px);
     transition: transform 0.2s ease-in-out;
@@ -288,7 +297,7 @@ p.form-label {
     margin-left: 0px;
     font-size: 20px; 
     text-decoration: none;
-    color: white;
+    color: #E8DCC4;
     transform: none;
 }
 
@@ -315,8 +324,9 @@ p.form-label {
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    background: linear-gradient(215deg, #653f88, rgba(25, 25, 25, 0.95));
-    border: 2px solid white;
+    background: linear-gradient(215deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
     border-radius: 20px;
     margin: 20px auto;
     margin-top: 40px;
@@ -362,21 +372,23 @@ p.form-label {
     gap: 10px;
     width: 100%;
     padding: 10px;
-    border: 2px solid white;
-    background-color: rgba(0, 0, 0, 0.707);
+    border: 2px solid #E8DCC4;
+    background-color: rgba(8, 18, 12, 0.72);
+    box-shadow: 0 0 10px rgba(139, 92, 246, 0.35);
     border-radius: 10px;
     box-sizing: border-box;
 }
 
 .first-place {
-    background-color: rgba(255, 217, 0, 0.716);
+    background-color: rgba(255, 217, 0, 0.583);
 }
 
 .second-place {
-    background-color: rgba(192, 192, 192, 0.464);
+    background-color: rgba(192, 192, 192, 0.388);
+    color: #1F3D2B;
 }
 
 .third-place {
-    background-color: rgba(165, 42, 42, 0.745);
+    background-color: rgba(165, 42, 42, 0.384);
 }
 
