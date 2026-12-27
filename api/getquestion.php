@@ -14,7 +14,7 @@
 
         include __DIR__ . '/../includes/connection.php';
 
-        $stmt = mysqli_prepare($conn, "SELECT id_quiz, domanda, risposta1, risposta2, risposta3, risposta4 FROM quiz WHERE id_argomento = ? ORDER BY RAND() LIMIT 5");
+        $stmt = mysqli_prepare($conn, "SELECT titolo, link, id_quiz, domanda, risposta1, risposta2, risposta3, risposta4 FROM quiz WHERE id_argomento = ? ORDER BY RAND() LIMIT 5");
         mysqli_stmt_bind_param($stmt, "i", $questionType);
         mysqli_stmt_execute($stmt);
 

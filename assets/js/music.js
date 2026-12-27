@@ -1,5 +1,6 @@
 let startButton= document.createElement('button');
-startButton.textContent = 'Pronto?';
+startButton.id = 'startButton';
+startButton.textContent = 'Iniziamo lo spettacolo?';
 startButton.style.display = 'none';
 
 document.body.appendChild(startButton);
@@ -86,6 +87,8 @@ async function checkAnswer(selectedOption) {
 
 function nextQuestion(event) {
 
+    resultP.style.display = 'none';
+
     for (let btn of buttons) {
         btn.disabled = false;
     }
@@ -94,7 +97,9 @@ function nextQuestion(event) {
         //gioco finito
         endP = document.getElementById('endP');
         endP.style.display = 'block';
-        endP.textContent = `Hai risposto correttamente a ${lastResult.score} domande su ${totalquestion}.`;
+        endP.textContent = `Hai risposto correttamente a ${lastResult.score} domande su ${totalquestion}!`;
+
+        gameDiv.style.marginTop = '50px';
 
         for (let btn of buttons) {
             btn.style.display = 'none';
@@ -113,6 +118,34 @@ function nextQuestion(event) {
                 console.log('Errore nel salvataggio del punteggio: ' + data.message);
             }
         });
+
+        let homeButton = document.createElement('button');
+        homeButton.id = 'homeButton';
+        homeButton.textContent = '➜ Torna alla Home';
+        homeButton.addEventListener('click', function() {
+            window.location.href = '../pages/intranet.php';
+        });
+        document.getElementById('endDiv').appendChild(homeButton);
+
+        //creiamo un div con i link delle canzoni chieste
+        let songsDiv = document.createElement('div');
+        songsDiv.id = 'songsDiv';
+        songsDiv.innerHTML = '<h3 id="songsH3"> <i id="songsIcon" class="fas fa-headphones"> </i> Ascolta le canzoni che ti sono state chieste:</h3>';
+        let songList = document.createElement('ul');
+        songList.id = 'songList';
+        data.forEach(item => {
+            let listItem = document.createElement('li');
+            let link = document.createElement('a');
+            link.classList.add('songListItem');
+            link.href = item.link;
+            link.textContent = item.titolo;
+            link.target = '_blank';
+            listItem.appendChild(link);
+            songList.appendChild(listItem);
+        });
+        songsDiv.appendChild(songList);
+        //lo aggiungiamo al body
+        document.body.appendChild(songsDiv);
 
         return;
     }
@@ -135,12 +168,16 @@ function nextQuestion(event) {
             if (await checkAnswer(button.dataset.option)) {
                 // Risposta corretta
                 resultP = document.getElementById('resultP');
+                resultP.classList.remove('incorrectAnswer');
+                resultP.style.display = 'block';
                 resultP.textContent = 'Risposta corretta!';
                 //aggiungilo alla classe corretta
                 resultP.classList.add('correctAnswer');
             } else { 
                 // Risposta sbagliata
                 resultP = document.getElementById('resultP');
+                resultP.classList.remove('correctAnswer');
+                resultP.style.display = 'block';
                 resultP.textContent = 'Risposta sbagliata!';
                 //aggiungilo alla classe sbagliata
                 resultP.classList.add('incorrectAnswer');
@@ -149,7 +186,7 @@ function nextQuestion(event) {
             setTimeout(() => {
                 currentquestion++;
                 nextQuestion();
-            }, 1500);
+            }, 100);
         };
 
     })

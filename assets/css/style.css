@@ -38,7 +38,7 @@ body {
     display: flex;
     align-items: center;
     gap: 16px;
-    background-color: #1F3D2B;
+    background: linear-gradient(215deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
     color: #E8DCC4;
     width: 100%;
     min-height: 40px;
@@ -51,17 +51,14 @@ body {
     color: #E8DCC4;
     text-decoration: none;
     margin-left: 20px;
-}
-
-.header a { 
-    color: #E8DCC4;
-    text-decoration: none;
-    margin-left: 20px;
     transition: transform 0.2s ease;
 }
 
 .header a:hover { 
     text-decoration: underline;
+    text-decoration-color: #8B5CF6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
     transform: translateY(-2px);
     transition: transform 0.2s ease;
 }
@@ -345,6 +342,9 @@ p.form-label {
     animation: dissolvenza 1.5s ease-in-out;
     font-size: 30px;
     text-decoration: underline;
+    text-decoration-color: #8B5CF6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
 }
 
 #playersDiv { 
@@ -422,4 +422,200 @@ p.form-label {
     text-decoration-color: #8B5CF6;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
+}
+
+#gameDiv { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background: linear-gradient(215deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+    border-radius: 20px;
+    margin: 20px auto;
+    margin-top: 100px;
+    height: auto;
+    width: 55%;
+    padding: 28px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 18px;
+    text-align: left;
+}
+
+#questionH2 {
+    text-align: center;
+    margin-top: 0px;
+    padding: 5px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 34px;
+    text-decoration: underline;
+    text-decoration-color: #8B5CF6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+#answersDiv { 
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+.answerBtn { 
+    font-family: Poppins, sans-serif;
+    padding: 14px 24px;
+    background-color: #8B5CF6;
+    color: #E8DCC4;
+    border: 2px solid #E8DCC4;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 18px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.answerBtn:hover { 
+    background-color: #523693;
+    transform: translateY(-3px);
+    transition: transform 0.2s ease-in-out;
+}
+
+.correctAnswer { 
+    background-color: rgba(0, 128, 0, 0.5);
+    color: #E8DCC4;
+    border: 2px solid #E8DCC4;
+}
+
+.incorrectAnswer { 
+    background-color: rgba(255, 0, 0, 0.5);
+    color: #E8DCC4;
+    border: 2px solid #E8DCC4;
+}
+
+#resultP { 
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 5px;
+    padding: 5px;
+    font-size: 40px;
+    border-radius: 10px;
+}
+
+#endDiv { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+#endP { 
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    padding: 5px;
+    font-size: 40px;
+}
+
+#startButton { 
+    font-family: Poppins, sans-serif;
+    padding: 10px 20px;
+    background-color: #8B5CF6;
+    color: #E8DCC4;
+    border: 6px solid #e8dcc4af;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 60px;
+    transition: transform 0.2s ease-in-out, box-shadow 0.4s ease-in-out;
+    margin: 240px auto;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35),
+                0 0 40px rgba(139, 92, 246, 0.25),
+                0 0 60px rgba(139, 92, 246, 0.15);
+    animation: dissolvenza 1.5s ease-in-out;
+}
+
+#startButton:hover { 
+    background-color: #523693;
+    box-shadow:
+        0 0 35px 12px rgba(139, 92, 246, 0.9),
+        0 0 70px 25px rgba(139, 92, 246, 0.65);    
+}
+
+#homeButton { 
+    font-family: Poppins, sans-serif;
+    padding: 10px 20px;
+    background-color: #8B5CF6;
+    color: #E8DCC4;
+    border: 6px solid #e8dcc4af;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 40px;
+    transition: transform 0.2s ease-in-out;
+    margin: 20px auto;
+}
+
+#homeButton:hover { 
+    background-color: #523693;
+    transform: translateY(-3px);
+    transition: transform 0.2s ease-in-out;
+}
+
+#songsDiv { 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0px;
+    background: linear-gradient(215deg, rgba(8, 18, 12, 0.82), rgba(18, 38, 26, 0.72));
+    border: 2px solid #8B5CF6;
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.35);
+    border-radius: 20px;
+    margin: 20px auto;
+    margin-top: 40px;
+    height: auto;
+    width: 55%;
+    padding: 10px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 18px;
+    text-align: left;
+}
+
+#songList { 
+    margin-top: 0px;
+}
+
+#songsH3 { 
+    text-align: center;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    padding: 10px;
+    animation: dissolvenza 1.5s ease-in-out;
+    font-size: 34px;
+    text-decoration: underline;
+    text-decoration-color: #8B5CF6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+#songsIcon { 
+    margin-right: 10px;
+}
+
+.songListItem,.songListItem:visited { 
+    display: inline-block;
+    transition: transform 0.2s ease-in-out;
+    font-family: Poppins, sans-serif;
+    padding: 10px 15px;
+    font-size: 20px;
+    color: #E8DCC4;
+    text-decoration: underline;
+    text-decoration-color: #8B5CF6;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+}
+
+.songListItem:hover { 
+    transform: translateY(-3px);
+    transition: transform 0.2s ease-in-out;
 }
