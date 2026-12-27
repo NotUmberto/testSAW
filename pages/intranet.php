@@ -26,7 +26,7 @@
             <div id ="playDivFlex">
                 <div id="playDivItem" class="flex-item">
                     <i class="fas fa-music"></i>
-                    <a class="index-link" href="#">Musica</a>
+                    <a class="index-link" href="music.php">Musica</a>
                 </div>
                 <div id="playDivItem" class="flex-item">
                     <i class="fas fa-compact-disc"></i>

@@ -8,10 +8,8 @@
         //mostri il menu per i loggati
         echo <<<STAMPA
         <div class="header" id="header-logged">
-                <a href="..."> primo link </a>
-                <a href="..."> secondo link </a>
+                <a href="player.php"> Profilo </a>
                 <a href="intranet.php"> Intranet </a>
-                <a href="../logout.php"> Logout </a>
             </div>
         STAMPA;
     } else {
@@ -23,4 +21,26 @@
             </div>
         STAMPA;
     }
+
 ?>
+
+<script> 
+    let logoutBtn = document.createElement('a');
+    logoutBtn.innerHTML = 'Logout';
+    logoutBtn.style.cursor = 'pointer';
+    logoutBtn.addEventListener('click', async () => {
+        const response = await fetch('../api/logout.php', {
+            method: 'POST'
+        });
+
+        if (response.ok) {
+            window.location.href = '../index.php';
+        } else {
+            console.error('Errore durante il logout');
+        }
+    });
+
+    if (document.getElementById('header-logged')) {
+        document.getElementById('header-logged').appendChild(logoutBtn);
+    }
+</script>
